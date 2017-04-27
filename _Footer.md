@@ -1,1 +1,1 @@
-test
+http://www.ebankie.com/blog
